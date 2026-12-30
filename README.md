@@ -1,298 +1,505 @@
 
-<!-- ===================================================== -->
-<!--                 DIVYA BHALODIA                         -->
-<!--             GITHUB PROFILE README                     -->
-<!-- ===================================================== -->
+<!-- ==========================================================
+     DIVYA BHALODIA | GITHUB PROFILE README
+     Theme: FUTURISTIC DIGITAL STUDIO
+     Colors: Midnight / Electric Violet / Cyan
+========================================================== -->
+
+<!-- ===================== ANIMATED HERO ===================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:09090B,40:312E81,100:06B6D4&text=DIVYA%20BHALODIA&fontSize=55&fontColor=FFFFFF&fontAlignY=45&desc=DEVELOPER%20%20%7C%20%20CREATOR%20%20%7C%20%20INNOVATOR&descSize=14&descAlignY=65&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B18,30:312E81,65:6D28D9,100:0891B2&height=250&section=header&text=DIVYA%20BHALODIA&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=ENGINEERING%20DIGITAL%20EXPERIENCES&descSize=16&descAlignY=58&animation=fadeIn" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Digital+Experiences.;Turning+Ideas+Into+Reality.;Exploring+AI+%26+Machine+Learning.;Creating+Things+That+Matter." alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=67E8F9&center=true&vCenter=true&width=700&lines=MERN+STACK+DEVELOPER;CREATIVE+WEB+DEVELOPER;AI+%2F+ML+ENTHUSIAST;BUILDING+BEYOND+THE+ORDINARY;TURNING+IDEAS+INTO+REALITY" />
+
+<br/><br/>
+
+<a href="https://divyabhalodia.vercel.app/">
+<img src="https://img.shields.io/badge/✦_EXPLORE_MY_PORTFOLIO-7C3AED?style=for-the-badge&labelColor=111827" />
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/divya-bhalodia/">
+<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0891B2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111827" />
+</a>
+&nbsp;
+<a href="mailto:divyabhalodia97@gmail.com">
+<img src="https://img.shields.io/badge/LET'S_TALK-EC4899?style=for-the-badge&logo=gmail&logoColor=white&labelColor=111827" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=BhalodiaDivya&style=for-the-badge&color=7C3AED&label=PROFILE+VISITS" />
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:06B6D4,50:7C3AED,100:06B6D4&height=3" width="85%" />
+
+</div>
+
+<!-- ===================== ABOUT ME ===================== -->
+
+<div align="center">
+
+# ✦ BEHIND THE CODE
+
+### Turning curiosity into creativity, and creativity into code.
+
+</div>
+
+<table>
+<tr>
+<td width="58%" valign="middle">
+
+<img src="https://img.shields.io/badge/WHO_AM_I-8B5CF6?style=for-the-badge&labelColor=111827" />
+
+# Hey, I'm Divya! 👋
+
+I'm a developer who loves creating digital products where **technology meets creativity**.
+
+Currently working as a **MERN Stack Developer Trainee**, exploring modern web technologies while expanding my knowledge of Artificial Intelligence and Machine Learning.
+
+I enjoy more than just writing code. I love thinking about how things look, feel, work and interact with people.
+
+### ✧ A little more about me
+
+- 💻 Developing modern web applications.
+- ⚡ Exploring creative and interactive websites.
+- 🤖 Learning AI and Machine Learning.
+- 🎨 Interested in UI/UX and visual experiences.
+- 🚀 Building personal projects and experimenting with ideas.
+- 🤝 Participated in two hackathons.
+- 🌱 Always curious about what's next in technology.
+
+<br/>
+
+**MY MINDSET**
+
+> Think creatively. Develop intelligently. Build experiences that matter.
+
+</td>
+
+<td width="42%" align="center" valign="middle">
+
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=85" width="100%" alt="Creative developer workspace" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/CREATIVE_MIND-ALWAYS_ON-8B5CF6?style=for-the-badge&labelColor=111827" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/STATUS-BUILDING_THE_FUTURE-06B6D4?style=flat-square&labelColor=111827" />
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ===================== TECHNOLOGY ECOSYSTEM ===================== -->
+
+<div align="center">
+
+# ⚡ MY TECHNOLOGY ECOSYSTEM
+
+### The tools behind my ideas.
+
+<img src="https://img.shields.io/badge/TECHNOLOGY-STACK-7C3AED?style=for-the-badge&labelColor=111827" />
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+
+### 🎨 FRONTEND DEVELOPMENT
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,figma&theme=dark&perline=3" />
+
+<sub>Interfaces · Components · Experiences</sub>
+
+</td>
+<td width="50%" valign="top" align="center">
+
+### ⚙️ BACKEND DEVELOPMENT
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,django,flask,java&theme=dark&perline=3" />
+
+<sub>APIs · Server Logic · Applications</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+
+### 🧠 AI / ML & DATA SCIENCE
+
+<img src="https://skillicons.dev/icons?i=python,tensorflow,opencv&theme=dark&perline=3" />
+
+<sub>Data Analysis · ML · Predictive Models</sub>
+
+</td>
+<td width="50%" valign="top" align="center">
+
+### 🗄️ DATABASES
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres&theme=dark&perline=3" />
+
+<sub>Data Management · Database Design</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+
+### 🛠️ DEVELOPMENT TOOLS
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman,vercel&theme=dark&perline=3" />
+
+<sub>Version Control · Development · Deployment</sub>
+
+</td>
+<td width="50%" valign="top" align="center">
+
+### ✏️ DESIGN & CREATIVE TOOLS
+
+<img src="https://skillicons.dev/icons?i=figma,ps,ai&theme=dark&perline=3" />
+
+<sub>UI/UX · Prototyping · Visual Design</sub>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/FRONTEND-REACT_&_NEXT.JS-61DAFB?style=flat-square&labelColor=111827" />
+<img src="https://img.shields.io/badge/BACKEND-NODE_&_PYTHON-22C55E?style=flat-square&labelColor=111827" />
+<img src="https://img.shields.io/badge/DATABASE-MONGODB_&_SQL-34D399?style=flat-square&labelColor=111827" />
+
+</div>
+
+---
+
+<!-- ===================== WHAT I CREATE ===================== -->
+
+<div align="center">
+
+# 🚀 WHAT I LOVE BUILDING
+
+<sub>MY AREAS OF INTEREST & CREATIVE DIRECTION</sub>
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/01-FULL_STACK_DEVELOPMENT-8B5CF6?style=for-the-badge&labelColor=111827" />
+
+### Web Applications
+
+Building complete digital products using React, Next.js, Node.js and modern development technologies.
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/02-ARTIFICIAL_INTELLIGENCE-06B6D4?style=for-the-badge&labelColor=111827" />
+
+### Intelligent Solutions
+
+Exploring AI, Machine Learning, data analysis and predictive applications.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/03-CREATIVE_DEVELOPMENT-EC4899?style=for-the-badge&labelColor=111827" />
+
+### Interactive Experiences
+
+Experimenting with animations, motion, immersive interfaces and creative web technologies.
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/04-UI_UX_DESIGN-F59E0B?style=for-the-badge&labelColor=111827" />
+
+### Design & Experience
+
+Combining visual storytelling, usability and thoughtful interface design.
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ===================== FEATURED PROJECTS ===================== -->
+
+<div align="center">
+
+# 💎 SELECTED PROJECTS
+
+### A collection of ideas transformed into working projects.
+
+<img src="https://img.shields.io/badge/BUILT_WITH_CURIOSITY-7C3AED?style=for-the-badge&labelColor=111827" />
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/BhalodiaDivya/Brewtopia">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=BhalodiaDivya&repo=Brewtopia&theme=tokyonight&hide_border=true&bg_color=101426&title_color=A78BFA" width="100%" />
+</a>
+
+### ☕ Brewtopia
+
+A café-themed web experience focused on presenting a modern coffee and dining concept.
+
+`HTML` `CSS`
+
+<a href="https://github.com/BhalodiaDivya/Brewtopia">↗ Explore Project</a>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/BhalodiaDivya/Raremints">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=BhalodiaDivya&repo=Raremints&theme=tokyonight&hide_border=true&bg_color=101426&title_color=A78BFA" width="100%" />
+</a>
+
+### 💎 Rare Mints
+
+An NFT marketplace concept built around digital collectibles and modern interface design.
+
+`HTML` `CSS` `JavaScript`
+
+<a href="https://github.com/BhalodiaDivya/Raremints">↗ Explore Project</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/BhalodiaDivya/Hacknuthon">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=BhalodiaDivya&repo=Hacknuthon&theme=tokyonight&hide_border=true&bg_color=101426&title_color=A78BFA" width="100%" />
+</a>
+
+### 🏆 Hacknuthon
+
+A hackathon project representing hands-on development, experimentation and collaborative problem-solving.
+
+`HTML`
+
+<a href="https://github.com/BhalodiaDivya/Hacknuthon">↗ Explore Project</a>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/BhalodiaDivya/Trixel">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=BhalodiaDivya&repo=Trixel&theme=tokyonight&hide_border=true&bg_color=101426&title_color=A78BFA" width="100%" />
+</a>
+
+### 🧩 Trixel
+
+A Python-based project exploring application development and problem-solving.
+
+`Python`
+
+<a href="https://github.com/BhalodiaDivya/Trixel">↗ Explore Project</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/BhalodiaDivya/Bistro-App">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=BhalodiaDivya&repo=Bistro-App&theme=tokyonight&hide_border=true&bg_color=101426&title_color=A78BFA" width="100%" />
+</a>
+
+### 🍽️ Bistro App
+
+A TypeScript-based application project.
+
+`TypeScript`
+
+<a href="https://github.com/BhalodiaDivya/Bistro-App">↗ Explore Project</a>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/BhalodiaDivya/Connect-Four">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=BhalodiaDivya&repo=Connect-Four&theme=tokyonight&hide_border=true&bg_color=101426&title_color=A78BFA" width="100%" />
+</a>
+
+### 🎮 Connect Four
+
+A browser-based implementation of the classic Connect Four game.
+
+`JavaScript`
+
+<a href="https://github.com/BhalodiaDivya/Connect-Four">↗ Explore Project</a>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<br/>
+
+<a href="https://github.com/BhalodiaDivya?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-8B5CF6?style=for-the-badge&logo=github&logoColor=white&labelColor=111827" />
+</a>
+
+</div>
+
+---
+
+<!-- ===================== CURRENT JOURNEY ===================== -->
+
+<div align="center">
+
+# 🌌 CURRENTLY EXPLORING
+
+### Always learning. Always evolving.
+
+</div>
+
+<table>
+<tr>
+<td width="33%" align="center">
+
+<img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="55" />
+
+### Next.js
+
+<sub>Modern web architecture and full-stack applications.</sub>
+
+</td>
+<td width="33%" align="center">
+
+<img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" width="55" />
+
+### AI / ML
+
+<sub>Intelligent systems and machine learning applications.</sub>
+
+</td>
+<td width="33%" align="center">
+
+<img src="https://skillicons.dev/icons?i=threejs&theme=dark" width="55" />
+
+### 3D Web
+
+<sub>Immersive interfaces and interactive experiences.</sub>
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ===================== GITHUB ACHIEVEMENTS ===================== -->
+
+<div align="center">
+
+# 🏅 GITHUB ACHIEVEMENTS
+
+<sub>MY DEVELOPMENT JOURNEY, ONE CONTRIBUTION AT A TIME.</sub>
+
+<br/><br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=BhalodiaDivya&theme=discord&no-frame=true&no-bg=true&margin-w=10&column=4" width="100%" alt="GitHub trophies" />
+
+</div>
+
+---
+
+<!-- ===================== GITHUB STATISTICS ===================== -->
+
+<div align="center">
+
+# 📊 THE DEVELOPER DASHBOARD
+
+### A visual overview of my GitHub activity.
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=BhalodiaDivya&show_icons=true&hide_border=true&bg_color=0B1020&title_color=67E8F9&icon_color=A78BFA&text_color=E2E8F0&rank_icon=github&include_all_commits=true" width="49%" alt="GitHub statistics" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BhalodiaDivya&layout=compact&hide_border=true&bg_color=0B1020&title_color=67E8F9&text_color=E2E8F0&langs_count=8" width="49%" alt="Most used languages" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=BhalodiaDivya&theme=tokyonight&hide_border=true&background=0B1020&ring=8B5CF6&fire=06B6D4&currStreakLabel=67E8F9" width="85%" alt="Contribution streak" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=BhalodiaDivya&bg_color=0B1020&color=67E8F9&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=MY%20CONTRIBUTION%20JOURNEY" width="100%" alt="Contribution graph" />
+
+</div>
+
+---
+
+<!-- ===================== CONTRIBUTION SNAKE ===================== -->
+
+<div align="center">
+
+# 🐍 CONTRIBUTION JOURNEY
+
+<sub>EVERY SQUARE TELLS A STORY.</sub>
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/BhalodiaDivya/BhalodiaDivya/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation" />
+
+</div>
+
+---
+
+<!-- ===================== CONNECT ===================== -->
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:111827,50:312E81,100:0891B2&height=150&section=header&text=LET'S%20CREATE%20SOMETHING&fontSize=27&fontColor=FFFFFF&animation=fadeIn&desc=Good%20ideas%20start%20with%20great%20conversations.&descSize=13&descAlignY=75" width="100%" />
+
+<br/>
+
+### Have an idea, opportunity or interesting project?
+
+Let's connect, collaborate and build something meaningful.
 
 <br/>
 
 <a href="https://divyabhalodia.vercel.app/">
-<img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/PORTFOLIO-Explore%20My%20Work-8B5CF6?style=for-the-badge&labelColor=111827" />
 </a>
-<a href="https://www.linkedin.com/in/divya-bhalodia/">
-<img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
-</a>
-<a href="mailto:divyabhalodia97@gmail.com">
-<img src="https://img.shields.io/badge/LET'S_TALK-000000?style=for-the-badge&logo=gmail&logoColor=EA4335" />
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=BhalodiaDivya&style=flat-square&color=6366F1&label=PROFILE+VIEWS" />
-
-</div>
-
----
-
-<!-- ================= ABOUT ME ================= -->
-
-<table border="0">
-<tr>
-<td width="60%" valign="top">
-
-## 01 / ABOUT ME
-
-### Hey, I'm Divya. 👋
-
-I'm a developer passionate about building digital products that combine functionality, creativity and great user experiences.
-
-Currently working as a **MERN Stack Developer Trainee**, while continuously exploring the world of Artificial Intelligence and Machine Learning.
-
-I enjoy experimenting with technologies, solving problems and transforming ideas into interactive experiences.
-
-<br/>
-
-- 💻 Full-stack web development
-- 🤖 Exploring AI & Machine Learning
-- 🎨 Creative development & UI/UX
-- 🚀 Building meaningful side projects
-- 🌱 Always learning, always creating
-
-<br/>
-
-**My philosophy:**
-
-> Don't just build something that works. Build something worth experiencing.
-
-</td>
-
-<td width="40%" align="center" valign="middle">
-
-<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&auto=format&fit=crop&q=85" width="100%" alt="Developer workspace" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/STATUS-ALWAYS%20BUILDING-06B6D4?style=for-the-badge&labelColor=09090B" />
-
-</td>
-</tr>
-</table>
-
----
-
-<!-- ================= TECH STACK ================= -->
-
-## 02 / TECH STACK
-
-*The tools I use to bring ideas to life.*
-
-<div align="center">
-
-### `01` — Languages
-
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css&theme=dark" />
-
-<br/><br/>
-
-### `02` — Frontend Development
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,figma&theme=dark" />
-
-<br/><br/>
-
-### `03` — Backend & Database
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,flask,mongodb,mysql,postgres&theme=dark" />
-
-<br/><br/>
-
-### `04` — AI / ML & Data Science
-
-<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,opencv&theme=dark" />
-
-<br/><br/>
-
-### `05` — Tools & Workflow
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman,vercel&theme=dark" />
-
-</div>
-
----
-
-<!-- ================= WHAT I DO ================= -->
-
-## 03 / WHAT I DO
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### ◈ Web Development
-
-Building modern, responsive and interactive web applications using React, Next.js, Node.js and modern frontend technologies.
-
-</td>
-<td width="50%" valign="top">
-
-### ◈ AI & Machine Learning
-
-Exploring intelligent applications through Python, data analysis, machine learning and predictive models.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ◈ Creative Development
-
-Experimenting with motion, animations, visual storytelling and immersive digital experiences.
-
-</td>
-<td width="50%" valign="top">
-
-### ◈ UI / UX Design
-
-Creating user-focused interfaces through wireframes, prototypes and thoughtful visual design.
-
-</td>
-</tr>
-</table>
-
----
-
-<!-- ================= PROJECTS ================= -->
-
-## 04 / SELECTED PROJECTS
-
-*A few things I've worked on.*
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### ☀️ Solar Power Prediction
-
-An intelligent application focused on predicting solar power generation using machine learning and data analysis.
-
-**Stack**
-
-`Python` `Machine Learning` `React` `Framer Motion`
-
-</td>
-<td width="50%" valign="top">
-
-### 🎓 Class Genie
-
-A Django-based educational application designed to simplify classroom management and academic workflows.
-
-**Stack**
-
-`Python` `Django` `HTML` `CSS`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 💎 Rare Mints
-
-An NFT marketplace concept designed around digital collectibles and a modern web interface.
-
-**Stack**
-
-`HTML` `CSS` `JavaScript`
-
-</td>
-<td width="50%" valign="top">
-
-### 🚌 BRTS Portal
-
-A portal developed with Java, data structures and database management concepts.
-
-**Stack**
-
-`Java` `DSA` `DBMS`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ⚡ Sorting Visualizer
-
-An interactive project demonstrating sorting algorithms through visual representations.
-
-**Stack**
-
-`JavaScript` `HTML` `CSS`
-
-</td>
-<td width="50%" valign="top">
-
-### 🚀 More Coming Soon
-
-Always experimenting with new ideas, technologies and projects.
-
-**Next up**
-
-`AI` `Next.js` `Creative Web`
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-<a href="https://github.com/BhalodiaDivya?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-6366F1?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
----
-
-<!-- ================= GITHUB ANALYTICS ================= -->
-
-## 05 / GITHUB ANALYTICS
-
-*Consistency is the real superpower.*
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=BhalodiaDivya&show_icons=true&hide_border=true&bg_color=09090B&title_color=38BDF8&icon_color=818CF8&text_color=E4E4E7&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BhalodiaDivya&layout=compact&hide_border=true&bg_color=09090B&title_color=38BDF8&text_color=E4E4E7" />
-
-<br/><br/>
-
-<img width="85%" src="https://streak-stats.demolab.com?user=BhalodiaDivya&hide_border=true&background=09090B&stroke=27272A&ring=6366F1&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=E4E4E7&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=71717A" />
-
-</div>
-
----
-
-<!-- ================= CONNECT ================= -->
-
-<div align="center">
-
-## 06 / LET'S BUILD SOMETHING TOGETHER
-
-Have an interesting idea, project or opportunity?
-
-I'm always open to connecting with people who love technology and creativity.
-
-<br/>
 
 <a href="https://www.linkedin.com/in/divya-bhalodia/">
-<img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LINKEDIN-Let's%20Connect-0891B2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111827" />
 </a>
+
 <a href="mailto:divyabhalodia97@gmail.com">
-<img src="https://img.shields.io/badge/GET%20IN%20TOUCH-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/EMAIL-Say%20Hello-EC4899?style=for-the-badge&logo=gmail&logoColor=white&labelColor=111827" />
 </a>
 
 <br/><br/>
 
-### `Think. Create. Experiment. Repeat.`
+### `DREAM IT. DESIGN IT. DEVELOP IT.`
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:09090B&height=120&section=footer" />
+<sub>CRAFTED WITH CURIOSITY BY DIVYA BHALODIA</sub>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,40:312E81,100:080B18&height=130&section=footer" width="100%" />
 
 </div>
+
+<!-- ===================== END OF README ===================== -->
